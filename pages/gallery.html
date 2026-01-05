@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie - Café Délice</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <a href="../index.html">
+      <img src="../images/logoyassine.png" alt="Logo FLAVORY YASSINE COFFE" class="toto">
+    </a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="gallery.html">Galerie</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="gallery-page">
+
+  <section class="gallery-hero">
+    <h1>Galerie</h1>
+    <p>Découvrez notre ambiance, nos produits et nos meilleurs moments.</p>
+  </section>
+
+  <section class="gallery-grid">
+
+    <!-- Remplace les src par tes vraies images -->
+    <div class="gallery-item">
+      <img src="../image/ambiancedj.webp" alt="Ambiance café" class="gallery-img">
+      <div class="gallery-overlay">
+        <span>Ambiance</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="../images/latte.jpg" alt="Café latte" class="gallery-img">
+      <div class="gallery-overlay">
+        <span>Latte</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="../images/dessert.jpg" alt="Desserts" class="gallery-img">
+      <div class="gallery-overlay">
+        <span>Desserts</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="../images/interieur.jpg" alt="Espace intérieur" class="gallery-img">
+      <div class="gallery-overlay">
+        <span>Intérieur</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="../images/produit.jpg" alt="Produits" class="gallery-img">
+      <div class="gallery-overlay">
+        <span>Produits</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="../images/barista.jpeg" alt="Barista" class="gallery-img">
+      <div class="gallery-overlay">
+        <span>Barista</span>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <img id="lightboxImg" src="" alt="Image agrandie">
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

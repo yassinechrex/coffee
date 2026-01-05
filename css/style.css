@@ -1,0 +1,634 @@
+/* Réinitialiser les marges et les espacements par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    overflow-x: hidden; /* Empêche le défilement horizontal */
+}
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+header.dark-mode {
+    background-color: #1e1e1e;
+}
+
+header nav ul li a.dark-mode {
+    color: #ffffff;
+}
+button.dark-mode-btn {
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button.dark-mode-btn:hover {
+    opacity: 0.8;
+}
+.menu-category.dark-mode {
+    background-color: #333;
+    color: #fff;
+}
+
+.menu-item.dark-mode {
+    background-color: #444;
+    color: #fff;
+}
+
+.menu-info h3.dark-mode,
+.menu-info p.dark-mode {
+    color: #fff;
+}
+
+.price.dark-mode {
+    color: #f5c16c;
+}
+
+/* L'ajout d'un effet de transition lors du changement entre les modes */
+body,
+header,
+.menu-item,
+.menu-info h3,
+.menu-info p,
+.price {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+/* Header (barre de menu) */
+header {
+    position: fixed; /* Fixe la barre en haut de la page */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    color: white;
+    padding: 15px 0;
+    z-index: 1; /* S'assure que le menu soit au-dessus de la vidéo */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.toto {
+    width: 100px;
+    height: 60px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+header nav ul li {
+    margin: 0 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Section Hero avec vidéo */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* La vidéo prend toute la hauteur de la page */
+    overflow: hidden;
+    padding-top: 60px; /* Ajout d'un padding pour laisser de l'espace à la barre de menu */
+}
+
+.video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* La vidéo reste en arrière-plan */
+}
+
+#video-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Assure que la vidéo couvre toute la zone sans distorsion */
+}
+
+.hero-text {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centre le texte verticalement et horizontalement */
+    color: white;
+    text-align: center;
+    z-index: 1; /* Le texte doit être au-dessus de la vidéo */
+ 
+}
+
+.hero-text h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.hero-text .cta {
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.hero-text .cta:hover {
+    background-color: #555;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .hero {
+        height: 150px; /* Ajuste la hauteur pour les petits écrans */
+    }
+
+    .hero-text h2 {
+        font-size: 2em;
+    }
+
+    .hero-text p {
+        font-size: 1em;
+    }
+}
+/* Menu Styling */
+.menu {
+    padding: 40px;
+    text-align: center;
+    margin-top: 150px;
+
+}
+
+.menu h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.menu-category {
+    margin-bottom: 40px;
+}
+
+.menu-category h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Styling for each menu item */
+.menu-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.menu-item:hover {
+    transform: scale(1.05);
+}
+
+/* Styling for the images */
+.menu-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+/* Styling for the menu item info */
+.menu-info {
+    text-align: left;
+}
+
+.menu-info h3 {
+    font-size: 1.5em;
+    color: #333;
+}
+
+.menu-info p {
+    font-size: 1em;
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.contact {
+    padding: 40px;
+    background-color: #f9f9f9;
+    text-align: center;
+    margin-top: 160px;
+    background-color: #ffffff;
+
+}
+.contact-info h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact-form button {
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #555;
+}
+
+/* Informations de contact */
+.contact-details {
+    margin-top: 30px;
+    text-align: left;
+    padding: 10px 20px;
+}
+
+.contact-details h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.contact-details p {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+/* Carte Google Maps */
+.map iframe {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+    border: none;
+}
+
+/* Réseaux sociaux */
+/* Réseaux sociaux */
+.social-media {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.social-media h2 {
+    margin-bottom: 20px;
+}
+
+.social-media .social {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    margin: 0 10px;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Couleurs officielles */
+.social.facebook {
+    background-color: #1877f2;
+}
+
+.social.instagram {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+.social.twitter {
+    background-color: #000;
+}
+
+/* Hover effect */
+.social:hover {
+    transform: scale(1.15);
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+
+/* About Section */
+
+/* ===== ABOUT PAGE ===== */
+.about-page {
+  padding-top: 90px; /* si ton header est fixed */
+}
+
+.about-hero {
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+              url("../image/about-bg.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.about-hero-content {
+  max-width: 850px;
+}
+
+.about-hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 12px;
+}
+
+.about-hero p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  line-height: 1.6;
+}
+
+.about-section {
+  padding: 35px 18px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-card {
+  width: 100%;
+  max-width: 1000px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.about-card h2 {
+  margin-bottom: 12px;
+  color: #222;
+  font-size: 1.6rem;
+}
+
+.about-card p {
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+.about-grid {
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.values-list {
+  list-style: none;
+  margin-top: 12px;
+  padding: 0;
+}
+
+.values-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+.values-list li span {
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+}
+
+
+/*galerie d'images*/
+/* ===== GALERIE ===== */
+.gallery-page {
+  padding-top: 150px; /* si header fixed */
+
+}
+
+.gallery-hero {
+  text-align: center;
+  padding: 40px 18px 20px;
+}
+
+.gallery-hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.gallery-hero p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grille */
+.gallery-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 18px 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Carte image */
+.gallery-item {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transform: scale(1);
+  transition: transform 0.4s ease, opacity 0.4s ease;
+  opacity: 0.95;
+}
+
+/* Effet visuel simple */
+.gallery-item:hover img {
+  transform: scale(1.08);
+  opacity: 1;
+}
+
+/* Overlay */
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.1), rgba(0,0,0,0.75));
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 14px;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay span {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: rgba(0,0,0,0.45);
+  padding: 8px 12px;
+  border-radius: 999px;
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 85vh;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 25px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gallery-item img {
+    height: 240px;
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery-item img {
+    height: 230px;
+  }
+}
+.user-location {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  font-size: 16px;
+  display: inline-block;
+  backdrop-filter: blur(6px);
+}
+.visit-count {
+    margin-top: 20px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 18px;
+    display: inline-block;
+}
